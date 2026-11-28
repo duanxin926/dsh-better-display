@@ -15,6 +15,7 @@
 import { memo, useMemo, useRef } from 'react'
 import type { ReactNode } from 'react'
 import type { MarkdownPathImages } from '@deepseek-ai/dsh-client-ui-primitives'
+import { copySelectionWithTex } from './copy-tex.js'
 import { IncrementalMarkdownParser } from './incremental.js'
 import { parseGfm, parseGfmWithMath } from './parse.js'
 import {
@@ -191,5 +192,7 @@ export const MarkdownText = memo(function MarkdownText({ text, streaming = false
     }
     return streamRef.current.render(text)
   }, [text, streaming, codeLabels, fileMentions, pathImages, renderText, renderAtom])
-  return <div className={css.markdown}>{children}</div>
+  // Math copies as TeX: KaTeX's hidden MathML arm otherwise serializes one
+  // glyph per line and the visible arm repeats its own copy (see copy-tex.ts).
+  return <div className={css.markdown} onCopy={event => { copySelectionWithTex(event.nativeEvent, event.currentTarget) }}>{children}</div>
 })
