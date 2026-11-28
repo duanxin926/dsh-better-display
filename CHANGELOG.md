@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Copied answer text no longer gains a line break around every inline code token. The reading view's motion seam wraps inline-code text in a span so the reveal stays one text leaf; that span sat inside the `inline-flex` code chip, and Chromium blockifies flex items, so its copy serializer treated each chip as a block and emitted `训练时 \nchest_pos\n 绑死了…` instead of `训练时 chest_pos 绑死了…`. A table cell holding a code token split the same way, turning a row into several lines. The chip is now an `inline-block` (`white-space: nowrap` keeps a token longer than the column on one line), which paints identically — pixel-compared on short and long chips — and copies as the plain text it shows. Verified on the built `lib/client.js` bundle with a headless Chromium copy of the reader's DOM.
+
 ## 0.4.1 — 2026-11-23
 
 - Full-screen image lightbox (`ImageLightbox`) for reader image attachments: opens at fitted 100% while small images keep natural pixels; wheel zooms `0.5×–8×` around the pointer (safe under rapid same-frame wheel bursts, ignores `deltaY === 0` horizontal wheel); drag pans 1:1 with a 15% keep-visible clamp on release; `Space`, `0`, or the zoom button resets to 100% centred; double-clicking the caption copies the path through `writeClipboard`; mounts `<dialog>` only while open and restores focus to the opener button on close. Includes unit and headless Chromium browser tests. Thanks @hansomgar (#106, #108).

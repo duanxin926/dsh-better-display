@@ -144,8 +144,18 @@
 }
 
 .markdown :not(pre) > code {
-  display: inline-flex;
-  align-items: center;
+  /* An inline-block chip, deliberately not an inline-flex box. The reader's
+     motion seam keeps the code text in a single span (see the inlineCode case
+     in `render.tsx`), and a span inside a flex container is a flex item:
+     Chromium blockifies flex items, so its copy serializer treated every code
+     chip as a block and emitted a line break before and after it. A copied
+     answer then read `训练时 \nchest_pos\n 绑死了…` instead of one sentence,
+     and a table cell split the same way. inline-block keeps the text in one
+     inline formatting context, so the selection copies the plain text it
+     shows. Painting is unchanged: a single-line chip keeps the same padding,
+     radius and baseline, and `nowrap` keeps a token longer than the column on
+     one unbreakable line, as the inline-flex box did. */
+  display: inline-block;
   box-sizing: border-box;
   font: var(--dsw-font-markdown-code);
   font-family: var(--ds-font-family-code);
@@ -153,6 +163,7 @@
   background-color: var(--dsw-alias-markdown-inline-code);
   border-radius: 6px;
   padding: 0 5px;
+  white-space: nowrap;
 }
 
 .markdown :where(h1, h2, h3, h4, h5, h6) code {
