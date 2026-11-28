@@ -11,8 +11,8 @@ const baseline = JSON.parse(read('compat/harness.json')) as {
 };
 const tag = `dsh-v${baseline.harnessVersion}`;
 
-test('CI and publish clone the baseline harness tag', () => {
-  for (const file of ['.github/workflows/ci.yml', '.github/workflows/publish.yml']) {
+test('CI clones the baseline harness tag', () => {
+  for (const file of ['.github/workflows/ci.yml']) {
     const text = read(file);
     assert.match(text, /compat\/harness\.json/);
     assert.doesNotMatch(text, /dsh-v\d/);

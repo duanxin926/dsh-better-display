@@ -66,6 +66,10 @@ npm run typecheck
 
 The harness compat check inside `npm run build` needs ripgrep and a Harness checkout. Optional environment variables are listed in `.env.example` and [AGENTS.md](AGENTS.md). The interactive reading-view path, a blank reader, a missing stylesheet, and a stuck fold are in [docs/runbooks/blank-reader.md](docs/runbooks/blank-reader.md).
 
+### Releasing (this fork)
+
+Not through npm: the `dsh-better-display` package name belongs to the upstream repository, so this fork ships no npm publish workflow. A release is the built `lib/` committed, a `vX.Y.Z` tag pushed, and a GitHub Release; install and upgrade with `github:duanxin926/dsh-better-display#vX.Y.Z`.
+
 ## License
 
 Display and Markdown pieces come from DeepSeek Harness (MIT). Motion is based on [Transitions.dev](https://transitions.dev/). This repo is [MIT](LICENSE).

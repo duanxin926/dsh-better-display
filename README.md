@@ -66,6 +66,10 @@ npm run typecheck
 
 `npm run build` 里的 Harness 兼容检查需要 ripgrep 和一份 Harness 检出。可选环境变量写在 `.env.example` 和 [AGENTS.md](AGENTS.md)。阅读页怎么点开、空白页、样式丢失和折叠停住见 [docs/runbooks/blank-reader.md](docs/runbooks/blank-reader.md)。
 
+### 发布（本 fork）
+
+不走 npm：上游的 npm 包名为 `dsh-better-display`，属于上游仓库，本仓库的发布工作流已移除。发版就是提交构建后的 `lib/`，打 `vX.Y.Z` tag 推上去，再建一个 GitHub Release；安装和升级都用 `github:duanxin926/dsh-better-display#vX.Y.Z`。
+
 ## 许可
 
 展示与 Markdown 部分来自 DeepSeek Harness（MIT）。动效参考 [Transitions.dev](https://transitions.dev/)。本仓库代码 [MIT](LICENSE)。
