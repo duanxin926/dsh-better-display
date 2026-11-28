@@ -2,6 +2,14 @@
 
 [English](./README.en.md)
 
+> **这是 [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display) 的分支（fork）**，基于上游 `v0.4.1`，由 duanxin926 维护。除下面的修复外，阅读页、折叠、动效与官方能力接入都来自上游；MIT 许可以及原始版权声明见 [LICENSE](./LICENSE) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+>
+> 本分支的差异（`v0.4.2`）：
+> - 修复阅读页复制文本时，行内代码前后被插入换行（`训练时 \nchest_pos\n 绑死了…`），表格里的代码 token 不再把一行拆成多行。
+> - 修复复制数学公式时 KaTeX 隐藏 MathML 造成的“一行一个字符”，复制出的公式现在是 TeX 源码（`$…$` / `$$…$$`），行内代码与正文保持完整。
+>
+> 安装时请用本仓库的地址（见下）；包名仍是 `dsh-better-display`，可直接替换上游版本。
+
 ## 安装
 
 ### DSH Studio 桌面 App（推荐）
@@ -9,15 +17,15 @@
 打开 **设置 → 插件 → 添加插件**，在“包名或地址”中输入：
 
 ```text
-github:aa2246740/dsh-better-display#v0.4.1
+github:duanxin926/dsh-better-display#v0.4.2
 ```
 
-桌面端的插件管理器负责 Desktop profile 和其内置包管理器。`v0.4.1` 是当前最新已打 tag 的安装目标，同时支持 DeepSeek Harness `0.2.1` 线（`>=0.2.1-rc.1`）与 `0.2.2` 线（`>=0.2.2-rc.5`），已包含编译好的 `lib/`，普通使用无需 clone、构建或安装 DSHX。若应用在安装完成后提示刷新或重新打开，请按提示完成。
+桌面端的插件管理器负责 Desktop profile 和其内置包管理器。`v0.4.2` 是当前最新已打 tag 的安装目标，同时支持 DeepSeek Harness `0.2.1` 线（`>=0.2.1-rc.1`）与 `0.2.2` 线（`>=0.2.2-rc.5`），已包含编译好的 `lib/`，普通使用无需 clone、构建或安装 DSHX。若应用在安装完成后提示刷新或重新打开，请按提示完成。
 
 ### Web CLI
 
 ```sh
-dsh plugin --profile web add github:aa2246740/dsh-better-display#v0.4.1
+dsh plugin --profile web add github:duanxin926/dsh-better-display#v0.4.2
 ```
 
 这条官方 CLI 命令只写入 `web` profile，不能修改 Desktop App 的 profile。本机 PATH 上需要有 **pnpm**。对于已经运行的 Web Host，请重新打开该 Host 一次，再刷新网页；插件 bundle 会在启动时读取。

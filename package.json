@@ -1,6 +1,6 @@
 {
   "name": "dsh-better-display",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "A calmer reading view for DeepSeek Harness: native process details, live reasoning, and clean final answers.",
   "type": "module",
   "license": "MIT",
@@ -194,11 +194,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aa2246740/dsh-better-display.git"
+    "url": "git+https://github.com/duanxin926/dsh-better-display.git"
   },
-  "homepage": "https://github.com/aa2246740/dsh-better-display#readme",
+  "homepage": "https://github.com/duanxin926/dsh-better-display#readme",
   "bugs": {
-    "url": "https://github.com/aa2246740/dsh-better-display/issues"
+    "url": "https://github.com/duanxin926/dsh-better-display/issues"
   },
   "keywords": [
     "deepseek-harness",
@@ -208,7 +208,8 @@
     "conversation",
     "reasoning",
     "streaming",
-    "accessibility"
+    "accessibility",
+    "fork"
   ],
   "lint-staged": {
     "*.{ts,tsx}": [

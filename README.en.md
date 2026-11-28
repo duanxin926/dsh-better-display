@@ -2,6 +2,14 @@
 
 [中文](./README.md)
 
+> **This is a fork of [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display)** based on upstream `v0.4.1`, maintained by duanxin926. Apart from the fixes below, the reading view, folding, motion, and the official-renderer bridge are upstream work; see [LICENSE](./LICENSE) and [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for the MIT license and original copyright notices.
+>
+> What this fork changes (`v0.4.2`):
+> - Copied reader text no longer gains a line break around every inline code token (`训练时 \nchest_pos\n 绑死了…`), and a code token in a table cell no longer splits the row.
+> - Copying math no longer emits one MathML glyph per line: each formula now copies as its TeX source (`$…$` / `$$…$$`), with the surrounding prose and inline code intact.
+>
+> Install from this repository (below); the package name is still `dsh-better-display`, so it replaces the upstream build directly.
+
 ## Install
 
 ### DSH Studio desktop app (recommended)
@@ -9,15 +17,15 @@
 Open **Settings → Plugins → Add plugin** and enter this in “Package name or address”:
 
 ```text
-github:aa2246740/dsh-better-display#v0.4.1
+github:duanxin926/dsh-better-display#v0.4.2
 ```
 
-The desktop plugin manager owns the Desktop profile and its bundled package manager. `v0.4.1` is the latest tagged install target, and it supports both the DeepSeek Harness `0.2.1` line (`>=0.2.1-rc.1`) and the `0.2.2` line (`>=0.2.2-rc.5`). It includes the built `lib/`; normal use needs no clone, build, or DSHX installation. Follow the app if it asks you to reload or reopen after installation.
+The desktop plugin manager owns the Desktop profile and its bundled package manager. `v0.4.2` is the latest tagged install target, and it supports both the DeepSeek Harness `0.2.1` line (`>=0.2.1-rc.1`) and the `0.2.2` line (`>=0.2.2-rc.5`). It includes the built `lib/`; normal use needs no clone, build, or DSHX installation. Follow the app if it asks you to reload or reopen after installation.
 
 ### Web CLI
 
 ```sh
-dsh plugin --profile web add github:aa2246740/dsh-better-display#v0.4.1
+dsh plugin --profile web add github:duanxin926/dsh-better-display#v0.4.2
 ```
 
 This official CLI command writes only the `web` profile; it cannot modify the Desktop App profile. **pnpm** must be on PATH. For an already-running Web Host, reopen that Host once and reload the page because bundles are read at boot.
