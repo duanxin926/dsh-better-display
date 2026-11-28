@@ -1,0 +1,27 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["tests/**/*.ts", "scripts/**/*.mjs", "tools/**/*.js"],
+  "project": ["src/**/*.{ts,tsx}", "!src/client/markdown/**", "!src/client/native/**"],
+  "ignore": ["lib/**"],
+  "ignoreExportsUsedInFile": true,
+  "ignoreIssues": {
+    "src/client/McpAppFrame.tsx": ["exports"],
+    "src/client/mcp-app.ts": ["exports"],
+    "src/client/projection.ts": ["exports"],
+    "src/client/official-slots.tsx": ["types"]
+  },
+  "ignoreBinaries": ["rg"],
+  "ignoreDependencies": [
+    "clsx",
+    "katex",
+    "mdast-util-math",
+    "micromark-core-commonmark",
+    "micromark-extension-gfm",
+    "micromark-factory-space",
+    "micromark-util-character",
+    "micromark-util-classify-character",
+    "micromark-util-decode-string",
+    "micromark-util-sanitize-uri",
+    "micromark-util-symbol"
+  ]
+}
