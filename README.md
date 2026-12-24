@@ -2,7 +2,7 @@
 
 [English](./README.en.md)
 
-> **这是 [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display) 的分支（fork）**，基于上游 `v0.4.1`，由 duanxin926 维护。除下面的修复外，阅读页、折叠、动效与官方能力接入都来自上游；MIT 许可以及原始版权声明见 [LICENSE](./LICENSE) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
+> **这是 [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display) 的分支（fork）**，基于上游 `v0.4.1`，由 duanxin926 维护。除下面的修复外，阅读页、折叠、动效与官方能力接入都来自上游；本分支衍生修改采用 [MITNC-1.0](./LICENSE) 许可，上游原始 MIT 许可与第三方版权声明均完整保留于 [LICENSE](./LICENSE) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
 >
 > 本分支的差异（`v0.4.2`）：
 > - 修复阅读页复制文本时，行内代码前后被插入换行（`训练时 \nchest_pos\n 绑死了…`），表格里的代码 token 不再把一行拆成多行。
@@ -72,4 +72,4 @@ npm run typecheck
 
 ## 许可
 
-展示与 Markdown 部分来自 DeepSeek Harness（MIT）。动效参考 [Transitions.dev](https://transitions.dev/)。本仓库代码 [MIT](LICENSE)。
+展示与 Markdown 部分来自 DeepSeek Harness（MIT）。动效参考 [Transitions.dev](https://transitions.dev/)。本分支衍生修改采用 [MITNC-1.0](./LICENSE) 许可，并完整保留上游原项目（`aa2246740/dsh-better-display`）的 MIT 许可与版权声明。

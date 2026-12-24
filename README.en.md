@@ -2,7 +2,7 @@
 
 [中文](./README.md)
 
-> **This is a fork of [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display)** based on upstream `v0.4.1`, maintained by duanxin926. Apart from the fixes below, the reading view, folding, motion, and the official-renderer bridge are upstream work; see [LICENSE](./LICENSE) and [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for the MIT license and original copyright notices.
+> **This is a fork of [aa2246740/dsh-better-display](https://github.com/aa2246740/dsh-better-display)** based on upstream `v0.4.1`, maintained by duanxin926. Apart from the fixes below, the reading view, folding, motion, and the official-renderer bridge are upstream work; modifications and derivative work in this fork are licensed under [MITNC-1.0](./LICENSE), with the upstream MIT license and third-party copyright notices preserved in [LICENSE](./LICENSE) and [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 >
 > What this fork changes (`v0.4.2`):
 > - Copied reader text no longer gains a line break around every inline code token (`训练时 \nchest_pos\n 绑死了…`), and a code token in a table cell no longer splits the row.
@@ -72,4 +72,4 @@ Not through npm: the `dsh-better-display` package name belongs to the upstream r
 
 ## License
 
-Display and Markdown pieces come from DeepSeek Harness (MIT). Motion is based on [Transitions.dev](https://transitions.dev/). This repo is [MIT](LICENSE).
+Display and Markdown pieces come from DeepSeek Harness (MIT). Motion is based on [Transitions.dev](https://transitions.dev/). Modifications and derivative work in this fork are licensed under [MITNC-1.0](./LICENSE), with the upstream original work (`aa2246740/dsh-better-display`) MIT license and copyright notice preserved.
